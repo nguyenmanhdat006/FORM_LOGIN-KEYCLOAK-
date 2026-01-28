@@ -5,9 +5,9 @@ export default function AuthProvider({ children }) {
   const [initialized, setInitialized] = useState(false);
 
   useEffect(() => {
-    keycloak
+    keycloak // ham khoi tao Keycloak Authentication Flow
       .init({
-        onLoad: "login-required",
+        onLoad: "check-sso",
         pkceMethod: "S256",
         checkLoginIframe: false,
       })
